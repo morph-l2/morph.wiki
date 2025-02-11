@@ -23,10 +23,10 @@
 
 ### PR
 
- - https://github.com/morph-l2/morph/pull/604 Add nonce for L1 -> L2 staker msg
- - https://github.com/morph-l2/morph/pull/603 Fix dos attack vulnerability of gov contract
- - https://github.com/morph-l2/morph/pull/598 Fix get all delegators in pagination
- - https://github.com/morph-l2/morph/pull/594 Fix claim all staking reward
+ - [ ] https://github.com/morph-l2/morph/pull/604 Add nonce for L1 -> L2 staker msg
+ - [ ] https://github.com/morph-l2/morph/pull/603 Fix dos attack vulnerability of gov contract
+ - [ ] https://github.com/morph-l2/morph/pull/598 Fix get all delegators in pagination
+ - [ ] https://github.com/morph-l2/morph/pull/594 Fix claim all staking reward
 
 ## Release 0.4.3 (main branch newest)
 
@@ -36,8 +36,8 @@
 
 ### PR
 
- - https://github.com/morph-l2/morph/pull/713 Notice Notice ...
- - https://github.com/morph-l2/morph/pull/714 Notice Notice ...
+ - [ ] https://github.com/morph-l2/morph/pull/713 Notice Notice ...
+ - [ ] https://github.com/morph-l2/morph/pull/714 Notice Notice ...
  - ...
 
 ## Release 0.4.2 (mainnet)
