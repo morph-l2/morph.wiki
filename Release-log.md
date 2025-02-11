@@ -1,19 +1,19 @@
 ## Pending PR:
 
- - [0.4.x] https://github.com/morph-l2/morph/pull/693
- - [0.4.3] https://github.com/morph-l2/morph/pull/718
- - [0.4.3] https://github.com/morph-l2/morph/pull/710
- - [0.4.3] https://github.com/morph-l2/morph/pull/709
- - [0.4.3] https://github.com/morph-l2/morph/pull/693
- - [0.4.3] https://github.com/morph-l2/morph/pull/691
- - [0.4.3] https://github.com/morph-l2/morph/pull/680
- - [0.4.3] https://github.com/morph-l2/morph/pull/661
- - [0.4.3] https://github.com/morph-l2/morph/pull/649
- - [0.4.3] https://github.com/morph-l2/morph/pull/636
- - [.....] https://github.com/morph-l2/morph/pull/626
- - [.....] https://github.com/morph-l2/morph/pull/625
- - [.....] https://github.com/morph-l2/morph/pull/601
- - [.....] https://github.com/morph-l2/morph/pull/538
+ - [0.4.x] https://github.com/morph-l2/morph/pull/693 Refactor staking
+ - [0.4.3] https://github.com/morph-l2/morph/pull/718 Notice ...
+ - [0.4.3] https://github.com/morph-l2/morph/pull/710 Notice ...
+ - [0.4.3] https://github.com/morph-l2/morph/pull/709 Notice ...
+ - [0.4.3] https://github.com/morph-l2/morph/pull/693 Notice ...
+ - [0.4.3] https://github.com/morph-l2/morph/pull/691 Notice ...
+ - [0.4.3] https://github.com/morph-l2/morph/pull/680 Notice ...
+ - [0.4.3] https://github.com/morph-l2/morph/pull/661 Notice ...
+ - [0.4.3] https://github.com/morph-l2/morph/pull/649 Notice ...
+ - [0.4.3] https://github.com/morph-l2/morph/pull/636 Notice ...
+ - [.....] https://github.com/morph-l2/morph/pull/626 Notice ...
+ - [.....] https://github.com/morph-l2/morph/pull/625 Notice ...
+ - [.....] https://github.com/morph-l2/morph/pull/601 Notice ...
+ - [.....] https://github.com/morph-l2/morph/pull/538 Notice ...
 
 ## Release 0.4.x
 
@@ -23,10 +23,10 @@
 
 ### PR
 
- - https://github.com/morph-l2/morph/pull/604
- - https://github.com/morph-l2/morph/pull/603
- - https://github.com/morph-l2/morph/pull/598
- - https://github.com/morph-l2/morph/pull/594
+ - https://github.com/morph-l2/morph/pull/604 Add nonce for L1 -> L2 staker msg
+ - https://github.com/morph-l2/morph/pull/603 Fix dos attack vulnerability of gov contract
+ - https://github.com/morph-l2/morph/pull/598 Fix get all delegators in pagination
+ - https://github.com/morph-l2/morph/pull/594 Fix claim all staking reward
 
 ## Release 0.4.3 (main branch newest)
 
@@ -36,8 +36,8 @@
 
 ### PR
 
- - https://github.com/morph-l2/morph/pull/713
- - https://github.com/morph-l2/morph/pull/714
+ - https://github.com/morph-l2/morph/pull/713 Notice Notice ...
+ - https://github.com/morph-l2/morph/pull/714 Notice Notice ...
  - ...
 
 ## Release 0.4.2 (mainnet)
