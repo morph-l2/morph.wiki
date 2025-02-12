@@ -2,8 +2,8 @@
 
  - [0.4.x] https://github.com/morph-l2/morph/pull/693 Refactor staking
  - [0.4.3] https://github.com/morph-l2/morph/pull/710 refactor: improve error handling and types in deploy.ts
- - [0.4.3] https://github.com/morph-l2/morph/pull/680 feat(tx-submitter): optimize rollup transaction processing
  - [0.4.3] https://github.com/morph-l2/morph/pull/649 Move block context to blob
+ - [.....] https://github.com/morph-l2/morph/pull/680 feat(tx-submitter): optimize rollup transaction processing
  - [.....] https://github.com/morph-l2/morph/pull/691 format code
  - [.....] https://github.com/morph-l2/morph/pull/636 Enhance README with Installation and Usage Sections
  - [.....] https://github.com/morph-l2/morph/pull/661 update devnet deploy config
