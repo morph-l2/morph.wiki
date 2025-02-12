@@ -38,7 +38,6 @@
  - [ ] https://github.com/morph-l2/morph/pull/714 fix(tx-submitter): update gas fee cap when replacing tip with min tip 
  - [ ] https://github.com/morph-l2/morph/pull/698 Lido Audit OZ fix
  - [ ] https://github.com/morph-l2/morph/pull/718 Fix spelling error
- - ...
 
 ## Release 0.4.2 (mainnet)
 
