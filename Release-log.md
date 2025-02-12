@@ -31,7 +31,7 @@
 ## Release 0.4.3 (main branch newest)
 
 ### Feature
- - block context
+ - Batch structure optimization: move block context to blob
  - ...
 
 ### PR
