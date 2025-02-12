@@ -32,12 +32,14 @@
 
 ### Feature
  - Batch structure optimization: move block context to blob
- - ...
+ - Audit issue fix
+ - Minor bug fix
 
 ### PR
 
- - [ ] https://github.com/morph-l2/morph/pull/713 Notice ...
- - [ ] https://github.com/morph-l2/morph/pull/714 Notice ...
+ - [ ] https://github.com/morph-l2/morph/pull/713 fix(tx-submitter): prevent panic by returning error
+ - [ ] https://github.com/morph-l2/morph/pull/714 fix(tx-submitter): update gas fee cap when replacing tip with min tip 
+ - [ ] https://github.com/morph-l2/morph/pull/698 Lido Audit OZ fix
  - ...
 
 ## Release 0.4.2 (mainnet)
