@@ -2,7 +2,7 @@
 
  - [0.4.x] https://github.com/morph-l2/morph/pull/693 Refactor staking
  - [0.4.3] https://github.com/morph-l2/morph/pull/710 refactor: improve error handling and types in deploy.ts
- - [0.4.3] https://github.com/morph-l2/morph/pull/649 Move block context to blob
+ - [0.4.3] https://github.com/morph-l2/morph/pull/723 update go-ethereum
  - [.....] https://github.com/morph-l2/morph/pull/680 feat(tx-submitter): optimize rollup transaction processing
  - [.....] https://github.com/morph-l2/morph/pull/691 format code
  - [.....] https://github.com/morph-l2/morph/pull/636 Enhance README with Installation and Usage Sections
@@ -33,7 +33,7 @@
  - Minor bug fix
 
 ### PR
-
+ - [ ] https://github.com/morph-l2/morph/pull/649 Move block context to blob
  - [ ] https://github.com/morph-l2/morph/pull/713 fix(tx-submitter): prevent panic by returning error
  - [ ] https://github.com/morph-l2/morph/pull/714 fix(tx-submitter): update gas fee cap when replacing tip with min tip 
  - [ ] https://github.com/morph-l2/morph/pull/698 Lido Audit OZ fix
